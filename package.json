@@ -1,0 +1,9 @@
+{
+  "name": "leli-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hindi voice assistant starter",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
